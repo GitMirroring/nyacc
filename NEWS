@@ -5,6 +5,10 @@ are permitted in any medium without royalty provided the copyright
 notice and this notice are preserved.  This file is offered as-is,
 without any warranty.
 
+2025-08-26  V2.02.4
+	* ffi-help-cd(cnvt-fields): Add step to expand typerefs.
+	* ffi-help-cd(mtail->ctype): If typename is cbase, use it.
+
 2025-08-24  V2.02.3
 	* c99(mach.scm): fix arg-expr-hack action; unquote $1 not 1
 	* c99(cxeval.scm): fix alignof-type expr in eval-c99-cx
