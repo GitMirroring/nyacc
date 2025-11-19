@@ -1,5 +1,8 @@
 This is version 2.02.5 of NYACC (Not Yet Another Compiler Compiler).
 
+NOTE: The repository on savannah only has versions numbered below 3.00.
+      For 3.00+, you need to clone from github.com/mwette/nyacc.
+
 Copyright (C) 2015-2025 Matthew Wette
 
 Copying and distribution of this file, with or without modification,
